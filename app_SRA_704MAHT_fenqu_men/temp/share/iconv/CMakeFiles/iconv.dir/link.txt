@@ -1,0 +1,2 @@
+/usr/bin/ar qc libiconv.a CMakeFiles/iconv.dir/lib/iconv.c.o CMakeFiles/iconv.dir/libcharset/lib/localcharset.c.o
+/usr/bin/ranlib libiconv.a
