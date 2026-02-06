@@ -1,0 +1,5 @@
+/home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/ubd/arch/arm/lib/relocate.o: \
+ relocate.S \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/uboot/include/linux/linkage.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/ubd/include2/asm/linkage.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/uboot/include/linux/config.h

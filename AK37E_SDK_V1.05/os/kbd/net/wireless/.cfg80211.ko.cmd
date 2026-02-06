@@ -1,0 +1,1 @@
+cmd_net/wireless/cfg80211.ko := /opt/arm-anykav500-linux-uclibcgnueabi/usr/bin/arm-anykav500-linux-uclibcgnueabi-ld -EL -r  -T /home/xiaoxiao/workspace/ruian_4wire/sk/AK37E_SDK_V1.05/os/kernel/scripts/module-common.lds --build-id  -o net/wireless/cfg80211.ko net/wireless/cfg80211.o net/wireless/cfg80211.mod.o

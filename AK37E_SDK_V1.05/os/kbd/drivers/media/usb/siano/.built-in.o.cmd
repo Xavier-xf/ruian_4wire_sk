@@ -1,0 +1,1 @@
+cmd_drivers/media/usb/siano/built-in.o :=  rm -f drivers/media/usb/siano/built-in.o; /opt/arm-anykav500-linux-uclibcgnueabi/usr/bin/arm-anykav500-linux-uclibcgnueabi-ar rcsD drivers/media/usb/siano/built-in.o

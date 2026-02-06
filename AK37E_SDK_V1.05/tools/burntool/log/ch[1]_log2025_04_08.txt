@@ -1,0 +1,91 @@
+=============Burn Information For Channel[1]=============
+Print Time: 2025-4-8 16:33:24
+
+ss g_udisk_burnnum: 0
+[16:33:24]work number = 1
+[16:33:24]burn_mode = 1, eMedium = 1
+[16:33:24]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[16:34:19]burn_spiflash fail.
+[16:34:19]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2025-4-8 16:34:53
+
+ss g_udisk_burnnum: 0
+[16:34:53]work number = 1
+[16:34:53]burn_mode = 1, eMedium = 1
+[16:34:53]Burn_GetRegValue fail
+[16:34:53]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2025-4-8 16:35:09
+
+ss g_udisk_burnnum: 0
+[16:35:09]work number = 1
+[16:35:09]burn_mode = 1, eMedium = 1
+[16:35:09]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[16:36:04]burn_spiflash fail.
+[16:36:04]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2025-4-8 16:39:16
+
+ss g_udisk_burnnum: 0
+[16:39:16]work number = 1
+[16:39:16]burn_mode = 1, eMedium = 1
+[16:39:16]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[16:40:11]burn_spiflash fail.
+[16:40:11]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2025-4-8 16:47:52
+
+ss g_udisk_burnnum: 0
+[16:47:52]work number = 1
+[16:47:52]burn_mode = 1, eMedium = 1
+[16:47:52]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[16:48:47]burn_spiflash fail.
+[16:48:47]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2025-4-8 16:50:32
+
+ss g_udisk_burnnum: 0
+[16:50:32]work number = 1
+[16:50:32]burn_mode = 1, eMedium = 1
+[16:50:32]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[16:51:46]end work number = 0
+[16:51:46]++Burn success++
+[16:51:46]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2025-4-8 17:08:02
+
+ss g_udisk_burnnum: 0
+[17:08:02]work number = 1
+[17:08:02]burn_mode = 1, eMedium = 1
+[17:08:02]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[17:09:17]end work number = 0
+[17:09:17]++Burn success++
+[17:09:17]close file
+
+
+

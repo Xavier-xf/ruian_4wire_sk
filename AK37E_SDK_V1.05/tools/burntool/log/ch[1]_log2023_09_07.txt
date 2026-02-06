@@ -1,0 +1,245 @@
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-7 09:07:37
+
+ss g_udisk_burnnum: 0
+[09:07:37]work number = 1
+[09:07:37]burn_mode = 1, eMedium = 1
+[09:07:37]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[09:09:01]end work number = 0
+[09:09:01]++Burn success++
+[09:09:01]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-7 09:11:39
+
+ss g_udisk_burnnum: 0
+[09:11:39]work number = 1
+[09:11:39]burn_mode = 1, eMedium = 1
+[09:11:39]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[09:13:04]end work number = 0
+[09:13:04]++Burn success++
+[09:13:04]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-7 09:20:11
+
+ss g_udisk_burnnum: 0
+[09:20:11]work number = 1
+[09:20:11]burn_mode = 1, eMedium = 1
+[09:20:11]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[09:20:17]burn_spiflash fail.
+[09:20:17]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-7 09:20:23
+
+ss g_udisk_burnnum: 0
+[09:20:23]work number = 1
+[09:20:23]burn_mode = 1, eMedium = 1
+[09:20:23]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[09:20:29]burn_spiflash fail.
+[09:20:29]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-7 09:20:36
+
+ss g_udisk_burnnum: 0
+[09:20:36]work number = 1
+[09:20:36]burn_mode = 1, eMedium = 1
+[09:20:36]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[09:20:41]burn_spiflash fail.
+[09:20:41]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-7 09:21:09
+
+ss g_udisk_burnnum: 0
+[09:21:09]work number = 1
+[09:21:09]burn_mode = 1, eMedium = 1
+[09:21:09]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[09:22:34]end work number = 0
+[09:22:34]++Burn success++
+[09:22:34]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-7 09:25:32
+
+ss g_udisk_burnnum: 0
+[09:25:32]work number = 1
+[09:25:32]burn_mode = 1, eMedium = 1
+[09:25:32]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[09:26:57]end work number = 0
+[09:26:57]++Burn success++
+[09:26:57]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-7 09:39:30
+
+ss g_udisk_burnnum: 0
+[09:39:30]work number = 1
+[09:39:30]burn_mode = 1, eMedium = 1
+[09:39:30]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[09:40:55]end work number = 0
+[09:40:55]++Burn success++
+[09:40:55]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-7 09:44:27
+
+ss g_udisk_burnnum: 0
+[09:44:27]work number = 1
+[09:44:27]burn_mode = 1, eMedium = 1
+[09:44:27]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[09:45:52]end work number = 0
+[09:45:52]++Burn success++
+[09:45:52]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-7 09:53:08
+
+ss g_udisk_burnnum: 0
+[09:53:08]work number = 1
+[09:53:08]burn_mode = 1, eMedium = 1
+[09:53:08]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[09:54:33]end work number = 0
+[09:54:33]++Burn success++
+[09:54:33]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-7 09:59:05
+
+ss g_udisk_burnnum: 0
+[09:59:05]work number = 1
+[09:59:05]burn_mode = 1, eMedium = 1
+[09:59:05]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[10:00:29]end work number = 0
+[10:00:29]++Burn success++
+[10:00:29]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-7 10:24:59
+
+ss g_udisk_burnnum: 0
+[10:24:59]work number = 1
+[10:24:59]burn_mode = 1, eMedium = 1
+[10:24:59]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[10:25:00]burn_spiflash fail.
+[10:25:00]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-7 10:25:08
+
+ss g_udisk_burnnum: 0
+[10:25:08]work number = 1
+[10:25:08]burn_mode = 1, eMedium = 1
+[10:25:08]Burn_GetRegValue fail
+[10:25:08]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-7 10:25:24
+
+ss g_udisk_burnnum: 0
+[10:25:24]work number = 1
+[10:25:24]burn_mode = 1, eMedium = 1
+[10:25:24]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[10:26:49]end work number = 0
+[10:26:49]++Burn success++
+[10:26:49]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-7 10:44:55
+
+ss g_udisk_burnnum: 0
+[10:44:55]work number = 1
+[10:44:55]burn_mode = 1, eMedium = 1
+[10:44:55]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[10:46:20]end work number = 0
+[10:46:20]++Burn success++
+[10:46:20]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-7 11:00:42
+
+ss g_udisk_burnnum: 0
+[11:00:42]work number = 1
+[11:00:42]burn_mode = 1, eMedium = 1
+[11:00:42]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[11:02:07]end work number = 0
+[11:02:07]++Burn success++
+[11:02:07]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-7 13:44:24
+
+ss g_udisk_burnnum: 0
+[13:44:24]work number = 1
+[13:44:24]burn_mode = 1, eMedium = 1
+[13:44:24]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[13:45:46]end work number = 0
+[13:45:46]++Burn success++
+[13:45:46]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-7 15:10:42
+
+ss g_udisk_burnnum: 0
+[15:10:42]work number = 1
+[15:10:42]burn_mode = 1, eMedium = 1
+[15:10:43]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[15:12:06]end work number = 0
+[15:12:06]++Burn success++
+[15:12:06]close file
+
+
+

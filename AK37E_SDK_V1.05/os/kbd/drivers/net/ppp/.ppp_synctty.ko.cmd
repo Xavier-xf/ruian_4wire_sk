@@ -1,0 +1,1 @@
+cmd_drivers/net/ppp/ppp_synctty.ko := /opt/arm-anykav500-linux-uclibcgnueabi/usr/bin/arm-anykav500-linux-uclibcgnueabi-ld -EL -r  -T /home/xiaoxiao/workspace/ruian_4wire/sk/AK37E_SDK_V1.05/os/kernel/scripts/module-common.lds --build-id  -o drivers/net/ppp/ppp_synctty.ko drivers/net/ppp/ppp_synctty.o drivers/net/ppp/ppp_synctty.mod.o

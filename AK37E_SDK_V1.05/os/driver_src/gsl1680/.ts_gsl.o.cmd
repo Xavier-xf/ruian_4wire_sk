@@ -1,0 +1,1 @@
+cmd_/home/xiaole/smb/TABA/AK37E_SDK_V1.05/os/driver_src/gsl1680/ts_gsl.o := arm-anykav500-linux-uclibcgnueabi-ld -EL    --strip-debug -r -o /home/xiaole/smb/TABA/AK37E_SDK_V1.05/os/driver_src/gsl1680/ts_gsl.o /home/xiaole/smb/TABA/AK37E_SDK_V1.05/os/driver_src/gsl1680/ts_gslX680.o /home/xiaole/smb/TABA/AK37E_SDK_V1.05/os/driver_src/gsl1680/gsl_point_id.o 

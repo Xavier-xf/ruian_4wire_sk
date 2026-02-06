@@ -1,0 +1,1 @@
+cmd_fs/configfs/configfs.ko := /opt/arm-anykav500-linux-uclibcgnueabi/usr/bin/arm-anykav500-linux-uclibcgnueabi-ld -EL -r  -T /home/xiaoxiao/workspace/ruian_4wire/sk/AK37E_SDK_V1.05/os/kernel/scripts/module-common.lds --build-id  -o fs/configfs/configfs.ko fs/configfs/configfs.o fs/configfs/configfs.mod.o

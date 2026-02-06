@@ -1,0 +1,119 @@
+
+
+=============Transc Information =============
+Print Time: 2025-04-14 08:10:42
+
+[08:10:42]GetLastError
+[08:10:42]USBName:F, idex:5, attachUSB_state:1
+[08:10:43]NULL
+[08:10:43]GetLastError
+[08:10:43]USBName:F, idex:5, attachUSB_state:1
+[08:10:44]NULL
+[08:11:51]BT_CommitTransc fail
+[08:11:51]BT_DownLoadCmd fail
+[08:11:51]BT_DownLoad fail
+
+
+=============Transc Information =============
+Print Time: 2025-04-14 08:12:30
+
+[08:12:30]GetLastError
+[08:12:30]USBName:F, idex:5, attachUSB_state:1
+[08:12:31]NULL
+[08:12:31]GetLastError
+[08:12:31]USBName:F, idex:5, attachUSB_state:1
+[08:12:32]NULL
+[08:13:40]BT_CommitTransc fail
+[08:13:40]BT_DownLoadCmd fail
+[08:13:40]BT_DownLoad fail
+
+
+=============Transc Information =============
+Print Time: 2025-04-14 08:14:12
+
+[08:14:12]GetLastError
+[08:14:12]USBName:F, idex:5, attachUSB_state:1
+[08:14:13]NULL
+[08:14:13]GetLastError
+[08:14:13]USBName:F, idex:5, attachUSB_state:1
+[08:14:14]NULL
+
+
+=============Transc Information =============
+Print Time: 2025-04-14 08:19:48
+
+[08:19:48]GetLastError
+[08:19:48]USBName:F, idex:5, attachUSB_state:1
+[08:19:49]NULL
+[08:19:49]GetLastError
+[08:19:49]USBName:F, idex:5, attachUSB_state:1
+[08:19:50]NULL
+[08:20:57]BT_CommitTransc fail
+[08:20:57]BT_DownLoadCmd fail
+[08:20:57]BT_DownLoad fail
+
+
+=============Transc Information =============
+Print Time: 2025-04-14 08:21:30
+
+[08:21:30]GetLastError
+[08:21:30]USBName:F, idex:5, attachUSB_state:1
+[08:21:31]NULL
+[08:21:31]GetLastError
+[08:21:31]USBName:F, idex:5, attachUSB_state:1
+[08:21:32]NULL
+
+
+=============Transc Information =============
+Print Time: 2025-04-14 08:24:57
+
+[08:24:57]GetLastError
+[08:24:57]USBName:F, idex:5, attachUSB_state:1
+[08:24:58]NULL
+[08:24:58]GetLastError
+[08:24:58]USBName:F, idex:5, attachUSB_state:1
+[08:24:59]NULL
+
+
+=============Transc Information =============
+Print Time: 2025-04-14 09:31:24
+
+[09:31:24]GetLastError
+[09:31:24]USBName:F, idex:5, attachUSB_state:1
+[09:31:25]NULL
+[09:31:25]GetLastError
+[09:31:25]USBName:F, idex:5, attachUSB_state:1
+[09:31:26]NULL
+
+
+=============Transc Information =============
+Print Time: 2025-04-14 09:45:05
+
+[09:45:05]GetLastError
+[09:45:05]USBName:F, idex:5, attachUSB_state:1
+[09:45:06]NULL
+[09:45:06]GetLastError
+[09:45:06]USBName:F, idex:5, attachUSB_state:1
+[09:45:07]NULL
+
+
+=============Transc Information =============
+Print Time: 2025-04-14 09:48:27
+
+[09:48:27]GetLastError
+[09:48:27]USBName:F, idex:5, attachUSB_state:1
+[09:48:28]NULL
+[09:48:28]GetLastError
+[09:48:28]USBName:F, idex:5, attachUSB_state:1
+[09:48:29]NULL
+
+
+=============Transc Information =============
+Print Time: 2025-04-14 09:54:18
+
+[09:54:18]GetLastError
+[09:54:18]USBName:F, idex:5, attachUSB_state:1
+[09:54:19]NULL
+[09:54:19]GetLastError
+[09:54:19]USBName:F, idex:5, attachUSB_state:1
+[09:54:20]NULL

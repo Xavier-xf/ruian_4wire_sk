@@ -1,0 +1,34 @@
+/home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/ubd/lib/libfdt/fdt_ro.o: \
+ fdt_ro.c \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/uboot/include/libfdt_env.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/uboot/include/compiler.h \
+ /opt/arm-anykav500-linux-uclibcgnueabi/lib/gcc/arm-anykav500-linux-uclibcgnueabi/4.9.4/include/stddef.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/uboot/include/linux/string.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/uboot/include/linux/types.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/uboot/include/linux/config.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/uboot/include/linux/posix_types.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/uboot/include/linux/stddef.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/ubd/include2/asm/posix_types.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/ubd/include2/asm/types.h \
+ /opt/arm-anykav500-linux-uclibcgnueabi/lib/gcc/arm-anykav500-linux-uclibcgnueabi/4.9.4/include/stdbool.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/ubd/include2/asm/string.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/ubd/include/config.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/uboot/include/config_cmd_defaults.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/uboot/include/config_defaults.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/uboot/include/configs/anycloud_ak37e.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/uboot/include/configs/ak_board.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/ubd/include2/asm/config.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/uboot/include/config_fallbacks.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/uboot/include/config_uncmd_spl.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/uboot/include/linux/linux_string.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/ubd/include2/asm/byteorder.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/uboot/include/linux/byteorder/little_endian.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/uboot/include/linux/compiler.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/uboot/include/linux/compiler-gcc.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/uboot/include/linux/compiler-gcc4.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/uboot/include/linux/byteorder/swab.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/uboot/include/linux/byteorder/generic.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/uboot/include/linux/types.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/uboot/include/fdt.h \
+ /home/flm/share/MEIOU/MO/AK37E_SDK_V1.05/os/uboot/include/libfdt.h \
+ libfdt_internal.h

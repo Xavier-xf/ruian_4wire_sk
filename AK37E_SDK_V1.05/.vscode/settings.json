@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "ak_fb.h": "c",
+        "lcd.h": "c",
+        "config.h": "c",
+        "common.h": "c"
+    }
+}
